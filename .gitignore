@@ -1,0 +1,10 @@
+.nodemodules
+.env
+dist
+coverage
+*.log
+.idea
+.vscode
+.DS_Store
+*.tsbuildinfo
+*.env
